@@ -14,13 +14,16 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#6202FF">
+<meta name="theme-color" content="#5600DA">
 <style>
 @font-face{font-family:"TT Travels Next";font-weight:700;font-display:swap;src:url(assets/tt.woff2) format("woff2")}
 @font-face{font-family:"Hand written";font-display:swap;src:url(assets/hw.woff2) format("woff2")}
 @font-face{font-family:Inter;font-weight:500;font-display:swap;src:url(assets/inter.woff2) format("woff2")}
 *{box-sizing:border-box}
-body{margin:0;min-height:100vh;min-height:100dvh;background:#6202ff url(assets/bg.jpg) center/cover;color:#fff;font:500 18px/1.5 Inter,system-ui,sans-serif;display:flex;flex-direction:column;align-items:center;padding:32px 20px 48px}
+html{background:#5600da}
+.bg{position:fixed;z-index:-1;left:0;top:0;width:100%;height:100vh;height:100lvh;background:#5600da url(assets/bg-tall.webp) center/cover no-repeat}
+@media (min-aspect-ratio:1/1){.bg{background-image:url(assets/bg-wide.webp)}}
+body{margin:0;min-height:100vh;min-height:100dvh;color:#fff;font:500 18px/1.5 Inter,system-ui,sans-serif;display:flex;flex-direction:column;align-items:center;padding:32px 20px 48px}
 .logo{width:132px;height:auto;display:block}
 main{width:100%;max-width:1120px;flex:1;display:grid;gap:28px;justify-items:center;align-content:center;margin-top:28px}
 h1{margin:0;font:700 clamp(36px,10.4vw,64px)/1.03 "TT Travels Next",sans-serif;letter-spacing:-.01em;text-align:center}
@@ -41,6 +44,7 @@ h1{margin:0;font:700 clamp(36px,10.4vw,64px)/1.03 "TT Travels Next",sans-serif;l
 </style>
 </head>
 <body>
+<div class="bg" aria-hidden="true"></div>
 <img class="logo" src="assets/logo.png" alt="Сетка" width="300" height="60">
 <main>
   <h1>ваш 2026<br>в Сетке</h1>
