@@ -28,7 +28,9 @@ body{overscroll-behavior-y:none}
 .bg{position:fixed;z-index:-1;left:0;top:0;width:100%;height:100vh;height:100lvh;background:#5500d9 url(assets/bg-tall.webp?v=2) center/cover no-repeat}
 @media (min-aspect-ratio:57/100){.bg{background-image:url(assets/bg-wide.webp?v=2)}}
 body{margin:0;min-height:100vh;min-height:100dvh;color:#fff;font:500 18px/1.5 Inter,system-ui,sans-serif;display:flex;flex-direction:column;align-items:center;padding:32px 20px 48px}
-.logo{width:132px;height:auto;display:block}
+.logo{width:156px;padding:12px;margin:-12px;display:block;border-radius:12px}
+.logo img{width:100%;height:auto;display:block}
+.logo:focus-visible{outline:3px solid #ffd43b}
 main{width:100%;max-width:1120px;flex:1;display:grid;gap:28px;justify-items:center;align-content:center;margin-top:28px}
 h1{margin:0;font:700 clamp(36px,10.4vw,64px)/1.03 "TT Travels Next",sans-serif;letter-spacing:-.01em;text-align:center}
 .tree{width:min(78vw,340px);height:auto;display:block}
@@ -39,7 +41,7 @@ h1{margin:0;font:700 clamp(36px,10.4vw,64px)/1.03 "TT Travels Next",sans-serif;l
 .sign{font:46px/1 "Hand written",cursive;color:#6202ff;margin:22px 0 0!important;transform:rotate(-3deg);transform-origin:left}
 @media (min-width:900px){
  body{padding:40px 48px 56px}
- .logo{align-self:flex-start;margin-left:max(0px,calc((100% - 1120px)/2))}
+ .logo{align-self:flex-start;margin-left:calc(max(0px,(100% - 1120px)/2) - 12px)}
  main{grid-template-columns:1fr 1fr;column-gap:56px;align-items:center;margin-top:16px}
  .art{grid-row:1/3}.tree{width:min(100%,62vh,500px)}
  h1{text-align:left;justify-self:start;align-self:end;font-size:60px}
@@ -49,7 +51,7 @@ h1{margin:0;font:700 clamp(36px,10.4vw,64px)/1.03 "TT Travels Next",sans-serif;l
 </head>
 <body>
 <div class="bg" aria-hidden="true"></div>
-<img class="logo" src="assets/logo.png" alt="Сетка" width="300" height="60">
+<a class="logo" href="https://setka.ru/" aria-label="Сетка — перейти на setka.ru"><img src="assets/logo.png" alt="Сетка" width="300" height="60"></a>
 <main>
   <h1>ваш 2026<br>в Сетке</h1>
   <div class="art"><img class="tree" src="assets/tree.webp?v=2" alt="Новогодняя ёлка, сложенная из комментов, со звездой на макушке" width="1280" height="1600"></div>
